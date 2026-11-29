@@ -78,26 +78,53 @@
 
                                <footer class="footer">@ 2025 Beaty-Hair</footer>
 
-                                <scrip>
+                                <script>
                                     let sacola = JSON.parse(localStorage.getItem('sacolaBeatyHair'));
                                     const notaBox = document.getElementById('nota-box');
                                  
                                     if (!sacola || sacola.length === 0) {
-                                        notaBox.innerHTML = '
+                                        notaBox.innerHTML = `
                                         <div style="text-align: center; padding: 2rem">
                                             <h2 style="color: var(--texto-medio);margin-bottom: 1rem; ">Nenhuma compra recente</h2>
                                             <p>Você ainda não finalizou nenhum pedido.</p>
                                             <a href="produtos.html" class="btn btn-primary" style="margin-top: 1.5rem; ">Ir às Compras</a>
-                                    }
+                                            </div>
+                                            `;
+  } else {
+
+    let totalGeral = 0;
+    let linhasProdutos = '';
+
+                                                
+    sacola.forEach(item => {        
+      const subtotal = item.preco * item.quantidade;
+     totalGeral += subtotal;
+     linhasProdutos += `
+      </tr>
+        <td>${item.nome}</td>
+        <td>${item.quantidade}</td>
+        <td>R$ ${item.preco.toFixed(2).replace('.', ',')}</td>
+        <td>R$ ${subtotal.toFixed(2).replace('.', ',')}</td>
+      </tr>
+     ´;
+ });
+
+            const hoje = new Date().toLocaleDateString('pt-BR');
+            const numNota = Math.floor(Math.random() * 9000) + 1000;
+
+            notaBox.innerHTML = `
+                <div class="nota-header">
+                    <h2>Beaty-Hair</h2>
+                    <p>CNPJ: 00.000.000/0001-00</p>
+                    <p>Rua das Flores, 123 - São Paulo/SP</p>
+                    </div>
+
+                    <div class="nota-info">
+                        <div><
+                            <p><strong>Nota numero:</strong> ${numNota}</p>
+                            <p><strong>Data:</strong ${hoje}</p>  
+                        <div>
+                        <div>
+                                                  
                                 
-                                  <>
-                                   <>
-                                    <>
-                                     <>
-                                      <>
-                                       <>
-                                        <>
-                                         <>
-                                          <>
-                                           <>
-                                            <>
+                            
