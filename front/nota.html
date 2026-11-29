@@ -150,5 +150,26 @@
                                      <div class="nota-total">Total: R$ ${totalGeral.toFixed(2).replace('.', ',')}</div>
 
                                      <div style="text-align: center; margin-top: 2rem; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap">
-                                
-                            
+                                       <!-- O botão de imprimir chama a função imprimirESair() -->
+                                       <button class="btn btn-primary" onclick-"imprimirESair()">🖨Imprimir Nota</button>
+                                       <button class="btn btn-secondary" onclick="recusarNota()">❌ Não quero nota fiscal</button>
+                                       </div>
+                                       ';
+                                       }
+                
+    
+  function imprimirESair(){
+    window.print(); 
+    
+    alert("Nota impressa com sucesso! Obrigado pela compra 💜");
+    localStorage.removeItem('sacolaBeatyHair');
+    window.location.href = 'index.html';
+  }
+                                        
+  function recusarNota(){
+    alert("Pedido finalizado sem nota fiscal. Obrigado pela compra! 💜");
+    localStorage.removeItem('sacolaBeatyHair');
+    window.location.href = 'index.html';
+  }
+              
+  
