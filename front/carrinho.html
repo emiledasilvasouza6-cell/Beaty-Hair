@@ -91,7 +91,66 @@
         const total = carrinho.reduce((acc, item) => acc + item.quantidade, 0);
         badge.innerText = total;
         badge.style.display = total > 0 ? 'flex' : 'none';
+    }
+    
+    function renderizar() {
+        const lista = document.getElementById('lista');
+        lista.innerHTML = '';
+        let total = 0;
+
+        if (carrinho.length === 0) {
+            lista.innerHTML = '<p style="text-align:center; padding: 2rem;">Seu Carrinho Está Vazio🛒</p>';
+        }
+        
+        carrinho.forEach((item, index) => {
+            const subtotal = item.preco * item.quantidade;
+            total += subtotal;
+            
+            lista.innerHTML += `
+            <div class="carrinho-item">
+                <div class="item-imagem">${item.img}</div>
+                <div class"item-detalhes">
+                    <h3>${item.nome}</h3>
+                    <div class="item-preco">R$ ${subtotal.toFixed(2).replace('.',',')}</div>
+                </div>
+                <div class="item-acoes">
+                    <div class="quantidade">
+                        <button onclick="mudarQtd(${index}, -1)">-</button>
+                        <span>${item.quantidade}</span>
+                        <button onclick="mudarQtd(${index}, 1)">+</button>
+                    </div>
+                </div>
+            `;
+        });
+        
+        document.getElementById('total').innerText = `R$ ${total.toFixed(2).replace('.',',')}`;
+        atualizarBadge();
     }    
+        
+            
+
+
+
+
+
+
+
+
+
+
+
+            
+
+
+
+
+
+
+
+
+
+
+        
 
 
 
