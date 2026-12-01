@@ -1,0 +1,114 @@
+/* ===== Variaveis de Cores Pasteis ===== */
+:root {
+  --rosa-pastel: #f8d7da;
+  --lilas-pastel: #e5d4f5;
+  --azul-pastel: #d4e8f0;
+  --verde-pastel: #d4f0e5;
+  --amarelo-pastel: #faf3d4;
+  --texto-escuro: #5a4a5c;
+  --texto-medio: #8a7a8c;
+  --texto-medio: #ffffff;
+  --sombra: 0 4px 15px rgba(90, 74, 92, 0.1);
+  --borda: 1px solid rgba(90, 74, 92, 0.15);
+}
+
+/* ===== Reset e Base ===== */
+*{
+ margin: 0; 
+ padding: 0;
+ box-sizing: border-box;
+ font-family: 'Segoe UI', 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, var(--rosa-pastel) 0%, var(--lilas-pastel) 50%, var(--azul-pastel) 100%);
+  min-height: 100vh;
+  color: var(--texto-escuro);
+  line-height: 1.6;
+}
+
+/* ===== Header / Navbar ===== */
+.header{
+background: rgba(255, 255, 255, 0.85);
+backdrop-filter: blur(10px);
+padding: 1rem 2rem;
+box-shadow: var(--sombra);
+position: sticky;
+top: 0;
+z-index: 100;
+}
+
+.navbar{
+  display: flex;
+  justify-content: space-between;  
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.logo{
+  font-size: 1.8rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #b892d4, #f4a5b5);
+  color: transparent;
+  letter-spacing: 1px;
+}
+
+.nav-links{
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.nav-links a { 
+  text-decoration: none;
+  color: var(--texto-escuro);
+  font-weight: 500;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background: var(--lilas-pastel);
+  color: #7a5a8c;
+}
+
+/* ===== icones do topo (carrinho e perfil) ===== */
+.nav-right{ 
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.carrinho-icone{
+  width: 40px;
+  height: 40px;  
+  background-color: var(--branco);
+  border: 2px solid var(--lilas-pastel);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.2s;
+  cursor: pointer;
+  position: relative;
+}
+
+.carrinho-icone:hover{
+    transform: scale(1.1);
+    background-color: var(--lilas-pastel);
+}
+
+.carrinho-icone svg {
+    width: 20px;
+    height: 20px;
+    fill: #7a5a8c;
+}
+
+
+
