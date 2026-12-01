@@ -202,4 +202,78 @@ z-index: 100;
   transform: translateY(-5px);  
 }
 
+.produto-imagem {
+  height: 180px;  
+  background: linear-gradient(135deg, var(--rosa-pastel), var(--lilas-pastel));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+}
 
+.produto-info {
+  padding: 1.2rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.produto-nome {
+  font-size: 1.2rem;  
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.produto-descricao {
+  color: var(--texto-medio);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  flex: 1;
+}
+
+.produto-preco {
+  font-size: 1.4rem;
+  font-weight: 700;  
+  color: #b892d4;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  display: inline-block;  
+  padding: 0.8rem 1.8rem;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  text-align: center;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #d4a5e0, #f4a5b5);
+  color: var(--branco);
+  box-shadow: 0 4px 12px rgba(212, 165, 224, 0.4);  
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(212,165, 224,0.6);
+}
+
+.btn-secondary {
+  background: var(--azul-pastel);  
+  color: var(--texto-escuro);
+    
+}
+
+.btn-secondary:hover {
+  background: #c0dce8;  
+}
+
+.btn-full {
+ width: 100%;  
+}
+
+/* ===== Formularios ===== */
