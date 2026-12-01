@@ -92,7 +92,7 @@
         badge.innerText = total;
         badge.style.display = total > 0 ? 'flex' : 'none';
     }
-    
+
     function renderizar() {
         const lista = document.getElementById('lista');
         lista.innerHTML = '';
@@ -125,7 +125,42 @@
         
         document.getElementById('total').innerText = `R$ ${total.toFixed(2).replace('.',',')}`;
         atualizarBadge();
-    }    
+    }
+    
+    function mudarQtd(index, valor) {
+        carrinho[index].quantidade += valor;
+        if (carrinho[index].quantidade < 1) carrinho[index].quantidade = 1;
+        localStorage.setItem('carrinhoBeatyHair', JSON.stringify(carrinho));
+        renderizar();
+    }
+
+    function remover(index) {
+        carrinho.splice(index, 1);
+        localStorage.setItem('carrinhoBeatyHair', JSON.stringify(carrinho));
+        renderizar();
+    }
+    
+    function finalizar() {
+        if(carrinho.length === 0) return alert("Carrinho vazio!");
+
+        localStorage.setItem('sacolaBeatyHair', JSON.stringify(carrinho));
+        localStorage.removeItem('carrinhoBeatyHair');
+
+        window.location.href = "pedido.html";
+    }
+    
+    function abrirModa1() { document.getElementById('modalLogin').classList.add('active');}
+    function fecharModa1() { document .getElementById('modalLogin').classList.remove('active');}
+
+    renderizar();
+  </script>
+</body>
+</html>
+
+
+
+
+
         
             
 
