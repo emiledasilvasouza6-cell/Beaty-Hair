@@ -56,6 +56,7 @@ class Cliente(db.Model):
 class Pedido(db.Model):
     __tablename__ = "pedidos"
 
+
     id = db.column(db.Integer, primary_key=True)
     data = db.column(db.DateTime, defalt=datetime.now)
     status = db.column(db.String(50), defalt="Pendente")
@@ -124,4 +125,31 @@ class ItemPedido(db.Model):
             "quantidde": self.quantidade,
             "preco_unitario": self.preco_unitario,
             "subtotal": self.quantidade * self.preco_unitario
+        }
+
+
+class Nota(db.Model):
+    __tablename__ = "notas"
+
+    id = db.column(db.Integer, primary_Key=True)
+    numero = db.column(db.String(50), unique=True, nullable=False)
+    data = db.column(db.DateTime, defalt=datetime.now)
+    valor = db.column(db.Float, nullable=False)
+    descricao = db.column(db.Text)
+    pedido_id = db.column(
+        db.Integer,
+        db.ForeignKey("pedidos_id"),
+        nullable=True
+    )
+
+    pedido = db.relationship("Pedido")
+
+    def to_dict(self):
+        return{
+            "id": self.id,
+            "numero": self.numero,
+            "data": self.data.strtime("%d/%m/%Y %H:%M"),
+            "valor": self.valor,
+            "descricao": self.descricao,
+            "pedido_id": self.pedido_id
         }
