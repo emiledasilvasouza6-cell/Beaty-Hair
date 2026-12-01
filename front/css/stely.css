@@ -277,3 +277,150 @@ z-index: 100;
 }
 
 /* ===== Formularios ===== */
+
+.from-group {
+  margin-bottom: 1.2rem;
+}
+
+.from-group babel {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 500;
+  color: var(--texto-escuro);
+}
+
+.from-group input,
+.from-group select {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid #e0d5e8;
+  border-radius: 12px;
+  font-size: 1rem;
+  background: #fefcff;
+  color: var(--texto-escuro);
+  transition: all 0.3s ease
+}
+
+.from-group input:focus,
+.from-group select:focus {
+  outline: none;
+  border-color: #c9a5e0;
+  box-shadow: 0 0 0 3px rgba(201, 165, 224, 0.25);
+}
+
+.from-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  background: var(--branco);
+  border-radius: 20px;
+  box-shadow: var(--sombra);
+  border: var(--borda);
+}
+
+table {
+  width: 100%;
+  border-collapse:collapse;
+  min-width: 600px;
+}
+
+thead {
+  background: var(--lilas-pastel);
+}
+
+th, td {
+  padding: 1rem 1.2rem;
+  text-align: left;
+  border-bottom: 1px solid #f0e8f5;
+}
+
+th {
+  font-weight: 600;
+  color: var(--texto-escuro);
+}
+
+tbody tr:hover {
+  backgroup: #fdf8ff;
+}
+
+/* ====   CARRINHO DE COMPRAS (PÁGINA) ==== */
+.carrinho-layout {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 2rem;
+  align-items: start;
+}
+
+.carrinho-item {
+  display: flex;
+  background: var(--branco);
+  border-radius: 20px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: var(--sombra);
+  border: var(--borda);
+  align-items: center;
+  gap: 1,5rem;
+}
+
+.item-imagem {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, var(--rosa-pastel), var(--lilas-pastel));
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+}
+
+.item-detalhes {
+  flex: 1;
+}
+
+.item-detalhes h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.2rem;
+}
+
+.item-detalhes p {
+  color: var(--texto-medio);
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+.item-preco {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #b892d4;
+}
+
+.item_acoes {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1rem;
+}
+
+.quantidade {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.quantidade button {
+  background: #f9f9f9;
+  border: none;
+  width: 30px;
+  height: 30px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: var(--texto-escuro);
+  transition: background 0.2s;
+}
