@@ -125,11 +125,9 @@
     function finalizar() {
       if(carrinho.length === 0) return alert("Carrinho vazio!");
       
-      // Salva os itens comprados em uma "Sacola" e limpa o carrinho
       localStorage.setItem('sacolaBeatyHair', JSON.stringify(carrinho));
       localStorage.removeItem('carrinhoBeatyHair');
       
-      // Vai para a tela de Pedidos para confirmar
       window.location.href = "pedido.html";
     }
 
