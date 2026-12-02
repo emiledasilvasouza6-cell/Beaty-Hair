@@ -1,15 +1,9 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-   <meta charset="UTF-8">
-   <title>Beaty-Hair | Carrinho</title>
-   <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-   <header class="header">
   <meta charset="UTF-8">
   <title>Beaty-Hair | Carrinho</title>
-  <link rel="stylesheet" href="css/stely.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="header">
@@ -17,38 +11,23 @@
       <div class="logo">Beaty-Hair</div>
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
-        <li><a href="produtos.html">Produtos</a></li>
-        <Li><a href="pedido.html">Pedidos</a></Li> 
+        <li><a href="produto.html">Produtos</a></li>
+        <li><a href="pedido.html">Pedidos</a></li>
         <li><a href="cliente.html">Clientes</a></li>
         <li><a href="nota.html">Notas</a></li>
-        <li><a href="produto.html"> Produtos</a></li>
-        <li><a href="pedido.html">Pedido</a></li>
-        <li><a href="cliente.html">Cliente</a></li>
-        <li><a href="nota.html">Nota</a></li>
         <li><a href="somos.html">Somos</a></li>
         <li><a href="admin.html">Admin</a></li>
       </ul>
       <div class="nav-right">
         <a href="carrinho.html" class="carrinho-icone" title="Meu Carrinho">
-          <svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99 255.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg> 
+          <svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
           <span class="carrinho-badge" id="badge-carrinho" style="display:none;">0</span>
         </a>
-        <a href="javascript:void(0)" class="perfil-icone" title="Minha Conta" onclick="abrirModa1()">
-          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10517.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3,08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
+        <a href="javascript:void(0)" class="perfil-icone" title="Minha Conta" onclick="abrirModal()">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
         </a>
       </div>
     </nav>
-   </header>           
-
-        <a href="carrinho.html" class="carrinho-ione" title="Meu Carrinho">
-          <svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 255.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2-2.9 2-2-.9-2-2-2z"/></svg>
-          <span class="carrinho-badge" id="badge-carrinho" style="display:none;">0</span>
-        </a>
-        <a href="javascript:void(0)" class="perfil-icone" title="Minha Conta" onclick="abrirModa1()">
-          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10-4.48 10-10517.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.33.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
-        </a>
-      </div>
-    </nav>                                             
   </header>
 
   <main class="container">
@@ -58,153 +37,106 @@
       <div class="carrinho-resumo">
         <h3>Resumo</h3>
         <div class="resumo-total">
-            <span>Total</span>
-            <span id="total">$ 0,00</span>
+          <span>Total</span>
+          <span id="total">R$ 0,00</span>
         </div>
-        <button class="btn btn-primary btn-ful" onclick="finalizar()">Finalizar Compra</button>
-        <a href="produto.html" class="btn btn-secondary btn-ful" style="margin-top: 1rem;"^>^Continuar Comprando</a>
+        <button class="btn btn-primary btn-full" onclick="finalizar()">Finalizar Compra</button>
+        <a href="produtos.html" class="btn btn-secondary btn-full" style="margin-top: 1rem;">Continuar Comprando</a>
       </div>
     </div>
   </main>
-  
+
+  <!-- MODAL DE LOGIN -->
   <div class="modal-overlay" id="modalLogin">
     <div class="modal-content">
-        <button class="modal-close" onclick="fecharModa1()">X</button>
-        <h2 class="login-title-novo">já Sou Cliente/Registrar</h2>
-        <p class="login-secure"><svg viewBox=" 0 0 24 24" width="14" fill="currentColor"><path d="M18 8h-1v6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg> Seus Dados Estão Protegidos.</p>
-        <div style="margin-top: 1rem;"><label style="font-size: 0.9rem; color: var(--texto-escuro);">Número De Celular Ou E-mail:</label><input type="text" class="login-inpput" style="margin-top: 0.5rem;"></div>
-        <button class="btn-continuar" onclick="alert('login realizado!');" fecharModa1();>Continuar</button>
-        <a href="#" class="login-link">Não Consegue Acessar Sua Conta?</a>
-        <div class="login-divider">ou</div> 
-        <button class="btn-social"><svg width="20" height="20" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.611,20.083H42V20H24v8h11.303c-1.649,4.657-6.08,8-11.303,8c-6.627,0-12-5.373-12-12c0-6.627,5.373-12,12-12c3.059,0,5.842,1.154,7.961,3.03915.657-5.657C34.046,6.053,29.268,4,24,4C12.955,4,4,12.955,4,24c0,11.045,8.955,20,20,20c11.045,0,20-8.955,20-20C44,22.659,43.862,21.35,43.611,20.083z"/><path fill="#FF3D00" d="M6.306,14.69116.571,4.819C14.655,15.108,18.961,12,24,12c3.059,0,5.842,1.154,7.961,3.03915.657-5.657C34.046,6.053,29.268,4,24,4C16.318,4,9.656,8.337,6.306,14.691z3"/><path fill="#1976D2" d="M43.611,20.083H42V20H24v8h11.303c-0.792,2.237-2.231,4.166-4.087,5.571c0.001-0.001,0.002-0.001,0.003-0.00216.19,5.238C36.971,39.205,44,34,44,24C44,22.659,43.862,21.35,43.611,20.083Z"/></svg> Prosseguir Com Google</button>
-        <div class="country-selector"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Brazil <svg viewBox="0 0 24 24" width="16" fill="currentColor"><path d="M7.41 8.59L12 13.1714.59-4.59-4.58L18 101-6 6-6-6 1.41-1.41z"/></svg></div>
+      <button class="modal-close" onclick="fecharModal()">✕</button>
+      <h2 class="login-title-novo">Já Sou Cliente/Registrar</h2>
+      <p class="login-secure"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg> Seus dados estão protegidos.</p>
+      <div style="margin-top: 1rem;"><label style="font-size: 0.9rem; color: var(--texto-escuro);">Número de celular ou E-mail:</label><input type="text" class="login-input" style="margin-top: 0.5rem;"></div>
+      <button class="btn-continuar" onclick="alert('Login realizado!'); fecharModal();">Continuar</button>
+      <a href="#" class="login-link">Não consegue acessar sua conta?</a>
+      <div class="login-divider">Ou</div>
+      <button class="btn-social"><svg width="20" height="20" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.611,20.083H42V20H24v8h11.303c-1.649,4.657-6.08,8-11.303,8c-6.627,0-12-5.373-12-12c0-6.627,5.373-12,12-12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C12.955,4,4,12.955,4,24c0,11.045,8.955,20,20,20c11.045,0,20-8.955,20-20C44,22.659,43.862,21.35,43.611,20.083z"/><path fill="#FF3D00" d="M6.306,14.691l6.571,4.819C14.655,15.108,18.961,12,24,12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C16.318,4,9.656,8.337,6.306,14.691z"/><path fill="#4CAF50" d="M24,44c5.166,0,9.86-1.977,13.409-5.192l-6.19-5.238C29.211,35.091,26.715,36,24,36c-5.202,0-9.619-3.317-11.283-7.946l-6.522,5.025C9.505,39.556,16.227,44,24,44z"/><path fill="#1976D2" d="M43.611,20.083H42V20H24v8h11.303c-0.792,2.237-2.231,4.166-4.087,5.571c0.001-0.001,0.002-0.001,0.003-0.002l6.19,5.238C36.971,39.205,44,34,44,24C44,22.659,43.862,21.35,43.611,20.083z"/></svg> Prosseguir com Google</button>
+      <div class="country-selector"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Brazil <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg></div>
     </div>
-  </div>  
-  
-  <footer class="footer">©️ 2025 Beaty-Hair</footer>
+  </div>
+
+  <footer class="footer">© 2025 Beaty-Hair</footer>
 
   <script>
-    let carrinho = JSON.parse(localStorage.getItem('carrinhoBeaty-Hair')) ||[];
+    let carrinho = JSON.parse(localStorage.getItem('carrinhoBeatyHair')) || [];
 
     function atualizarBadge() {
-        const badge = document.getElementById('badge-carrinho');
-        const total = carrinho.reduce((acc, item) => acc + item.quantidade, 0);
-        badge.innerText = total;
-        badge.style.display = total > 0 ? 'flex' : 'none';
+      const badge = document.getElementById('badge-carrinho');
+      const total = carrinho.reduce((acc, item) => acc + item.quantidade, 0);
+      badge.innerText = total;
+      badge.style.display = total > 0 ? 'flex' : 'none';
     }
 
     function renderizar() {
-        const lista = document.getElementById('lista');
-        lista.innerHTML = '';
-        let total = 0;
+      const lista = document.getElementById('lista');
+      lista.innerHTML = '';
+      let total = 0;
 
-        if (carrinho.length === 0) {
-            lista.innerHTML = '<p style="text-align:center; padding: 2rem;">Seu Carrinho Está Vazio🛒</p>';
-        }
+      if (carrinho.length === 0) {
+        lista.innerHTML = '<p style="text-align:center; padding: 2rem;">Seu carrinho está vazio 🛒</p>';
+      }
+
+      carrinho.forEach((item, index) => {
+        const subtotal = item.preco * item.quantidade;
+        total += subtotal;
         
-        carrinho.forEach((item, index) => {
-            const subtotal = item.preco * item.quantidade;
-            total += subtotal;
-            
-            lista.innerHTML += `
-            <div class="carrinho-item">
-                <div class="item-imagem">${item.img}</div>
-                <div class"item-detalhes">
-                    <h3>${item.nome}</h3>
-                    <div class="item-preco">R$ ${subtotal.toFixed(2).replace('.',',')}</div>
-                </div>
-                <div class="item-acoes">
-                    <div class="quantidade">
-                        <button onclick="mudarQtd(${index}, -1)">-</button>
-                        <span>${item.quantidade}</span>
-                        <button onclick="mudarQtd(${index}, 1)">+</button>
-                    </div>
-                </div>
-            `;
-        });
-        
-        document.getElementById('total').innerText = `R$ ${total.toFixed(2).replace('.',',')}`;
-        atualizarBadge();
+        lista.innerHTML += `
+          <div class="carrinho-item">
+            <div class="item-imagem">${item.img}</div>
+            <div class="item-detalhes">
+              <h3>${item.nome}</h3>
+              <div class="item-preco">R$ ${subtotal.toFixed(2).replace('.', ',')}</div>
+            </div>
+            <div class="item-acoes">
+              <div class="quantidade">
+                <button onclick="mudarQtd(${index}, -1)">-</button>
+                <span>${item.quantidade}</span>
+                <button onclick="mudarQtd(${index}, 1)">+</button>
+              </div>
+              <button class="btn-remover" onclick="remover(${index})">Remover</button>
+            </div>
+          </div>
+        `;
+      });
+
+      document.getElementById('total').innerText = `R$ ${total.toFixed(2).replace('.', ',')}`;
+      atualizarBadge();
     }
-    
+
     function mudarQtd(index, valor) {
-        carrinho[index].quantidade += valor;
-        if (carrinho[index].quantidade < 1) carrinho[index].quantidade = 1;
-        localStorage.setItem('carrinhoBeatyHair', JSON.stringify(carrinho));
-        renderizar();
+      carrinho[index].quantidade += valor;
+      if (carrinho[index].quantidade < 1) carrinho[index].quantidade = 1;
+      localStorage.setItem('carrinhoBeatyHair', JSON.stringify(carrinho));
+      renderizar();
     }
 
     function remover(index) {
-        carrinho.splice(index, 1);
-        localStorage.setItem('carrinhoBeatyHair', JSON.stringify(carrinho));
-        renderizar();
+      carrinho.splice(index, 1);
+      localStorage.setItem('carrinhoBeatyHair', JSON.stringify(carrinho));
+      renderizar();
     }
-    
+
     function finalizar() {
-        if(carrinho.length === 0) return alert("Carrinho vazio!");
-
-        localStorage.setItem('sacolaBeatyHair', JSON.stringify(carrinho));
-        localStorage.removeItem('carrinhoBeatyHair');
-
-        window.location.href = "pedido.html";
+      if(carrinho.length === 0) return alert("Carrinho vazio!");
+      
+      // Salva os itens comprados em uma "Sacola" e limpa o carrinho
+      localStorage.setItem('sacolaBeatyHair', JSON.stringify(carrinho));
+      localStorage.removeItem('carrinhoBeatyHair');
+      
+      // Vai para a tela de Pedidos para confirmar
+      window.location.href = "pedido.html";
     }
-    
-    function abrirModa1() { document.getElementById('modalLogin').classList.add('active');}
-    function fecharModa1() { document .getElementById('modalLogin').classList.remove('active');}
+
+    function abrirModal() { document.getElementById('modalLogin').classList.add('active'); }
+    function fecharModal() { document.getElementById('modalLogin').classList.remove('active'); }
 
     renderizar();
   </script>
 </body>
 </html>
-
-
-
-
-
-        
-            
-
-
-
-
-
-
-
-
-
-
-
-            
-
-
-
-
-
-
-
-
-
-
-        
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
